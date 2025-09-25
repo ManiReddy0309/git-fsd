@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>JavaScript Function Types</title>
+<style>
+body{
+font-family:Arial;
+text-align:center;
+margin-top:40px;
+}
+button{
+margin:10px;
+paddding:10px;
+}
+#result{
+margin-top:20px;
+font-size:18px;
+}
+</style>
+</head>
+<body>
+<h2>JavaScript Function Types Demo</h2>
+<button onclick="greetUser()">Function Declaration</button>
+<button onclick="calculateSum()">Function Defination</button>
+<button onclick="greetUser()">Arrow Function</button>
+<div id="result"></div>
+<script>
+function greetUser(){
+document.getElementById("result").innerHTML="Hello from a Function Declaration!";
+}
+var calculateSum=function(){
+let a=5,b=7;
+document.getElementById("result").innerHTML=" Sum(Function Expression):"+(a+b);
+};
+var showDate=()=>{
+let today=new Date();
+document.getElementById("result").innerHTML="Today's Date:"+today.toDateString();
+};
+</script>
+</body>
+</html>
